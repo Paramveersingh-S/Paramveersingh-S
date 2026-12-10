@@ -16,13 +16,14 @@ Machine learning and systems engineer focused on LLM inference, model serving, G
 
 | Project | Description | Links |
 |---------|-------------|-------|
-| **Awaaz** | Edge speech-to-text and voice intelligence system for English and Punjabi | [Code](https://github.com/Paramveersingh-S/Awaaz) |
+| **Swizzle Runtime** | Pure-Rust + AVX2/CUDA/Vulkan deterministic GGUF LLM inference engine | [Code](https://github.com/Swizzle-AI/swizzle-runtime) |
 | **Swizzle** | Inference that remembers what it already read | [Code](https://github.com/Paramveersingh-S/Swizzle) |
 | **GateKeeper** | Token-aware LLM API gateway in Go with multi-provider failover and Redis semantic caching | [Code](https://github.com/Paramveersingh-S/GateKeeper) |
-| **CircuitPilot** | Multi-agent workflow (LLM planner, IPC-rules critic, physics router) that turns natural language into KiCad PCB layouts | [Code](https://github.com/Paramveersingh-S/CircuitPilot) |
 | **Semantic-search-RAG** | Distributed hybrid retrieval engine (BM25, dense vectors, SPLADE) served over gRPC | [Code](https://github.com/Paramveersingh-S/Semantic-search-RAG) |
-| **microgpt** | Compact Llama-3 style small language model implemented from scratch in PyTorch | [Code](https://github.com/Paramveersingh-S/microgpt) |
 | **Custom-HGEMM** | Half-precision GEMM CUDA kernel built from scratch (WMMA, CuTe, async pipelining) | [Code](https://github.com/Paramveersingh-S/Custom-HGEMM) |
+| **Awaaz** | Edge speech-to-text and voice intelligence system for English and Punjabi | *Private* |
+| **CircuitPilot** | Multi-agent workflow (LLM planner, IPC-rules critic, physics router) that turns natural language into KiCad PCB layouts | *Private* |
+| **microgpt** | Compact Llama-3 style small language model implemented from scratch in PyTorch | *Private* |
 
 ---
 
